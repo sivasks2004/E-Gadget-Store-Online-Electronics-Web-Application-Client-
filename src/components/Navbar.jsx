@@ -61,7 +61,7 @@ const Navbar = ({ componentrender, component, userData }) => {
 
             <nav class="navbar navbar-expand-lg bg-white shadow fixed-top d-lg-none d-block">
                 <div class="container " >
-                    <img className='d-flex' src="https://firebasestorage.googleapis.com/v0/b/sivaraj-stores.appspot.com/o/productimages%2FFCB_Logo_2.png?alt=media&token=a2df2f8f-0505-4030-bfda-53744aa3a3b9" width="50px" alt="Logo" />
+                    <img className='d-flex' src="https://res.cloudinary.com/dr9vtaihj/image/upload/EGS_Logo_sttrex.png" width="50px" alt="Logo" />
                     <a className='text-dark navbar-toggler border-0' data-bs-toggle="collapse" aria-expanded="false" data-bs-target="#navbar" aria-controls="navbar" onClick={() => setNavToggleIcon(!navtoggleicon)}>
                         {navtoggleicon ? (
                             <i className='bi bi-x-lg'></i>
@@ -79,7 +79,7 @@ const Navbar = ({ componentrender, component, userData }) => {
                                 <a className={`navigation p-2 fw-regular mx-2 ${component === "Products" ? "text-coral" : ""}`} onClick={() => componentrender("Products")} >Products</a>
                             </li>
                             <li class="nav-item my-3 my-lg-0" aria-expanded="false" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" onClick={() => setNavToggleIcon(!navtoggleicon)}>
-                                <a className={`navigation p-2 fw-regular mx-2 ${component === "About" ? "text-coral" : ""}`} onClick={()=> CompositionEvent(scrollToAboutSection)} >About</a>
+                                <a className={`navigation p-2 fw-regular mx-2 ${component === "About" ? "text-coral" : ""}`} onClick={() => componentrender("About")} >About</a>
                             </li>
                             <li class="nav-item my-3 my-lg-0" aria-expanded="false" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" onClick={() => setNavToggleIcon(!navtoggleicon)}>
                                 <a className={`navigation p-2 fw-regular mx-2 ${component === "Contact" ? "text-coral" : ""}`} onClick={() => componentrender("Contact")} >Contact Us</a>
@@ -126,7 +126,7 @@ const Navbar = ({ componentrender, component, userData }) => {
 
             <nav class="navbar navbar-expand-lg bg-white shadow fixed-top d-lg-block d-none">
                 <div class="container" >
-                <img className='d-flex' src="https://firebasestorage.googleapis.com/v0/b/sivaraj-stores.appspot.com/o/productimages%2FFCB_Logo.png?alt=media&token=6e559136-9766-4122-a7e8-24727c6479a8" width="50px" />
+                <img className='d-flex' src="https://res.cloudinary.com/dr9vtaihj/image/upload/EGS_Logo_sttrex.png" width="50px" />
                     <a className='text-dark navbar-toggler border-0' data-bs-toggle="collapse" aria-expanded="false" data-bs-target="#navbar" aria-controls="navbar" onClick={() => setNavToggleIcon(!navtoggleicon)}>
                         {navtoggleicon ? (
                             <i className='bi bi-x-lg'></i>
@@ -143,7 +143,7 @@ const Navbar = ({ componentrender, component, userData }) => {
                                 <a className={`navigation p-2 fw-regular mx-2 ${component === "Products" ? "text-coral" : ""}`} onClick={() => componentrender("Products")} >Products</a>
                             </li>
                             <li class="nav-item my-3 my-lg-0" aria-expanded="false" data-bs-target="#navbar" aria-controls="navbar">
-                                <a className={`navigation p-2 fw-regular mx-2 ${component === "About" ? "text-coral" : ""}`} onClick={scrollToAboutSection} >About</a>
+                                <a className={`navigation p-2 fw-regular mx-2 ${component === "About" ? "text-coral" : ""}`} onClick={() => componentrender("About")} >About</a>
                             </li>
                             <li class="nav-item my-3 my-lg-0" aria-expanded="false" data-bs-target="#navbar" aria-controls="navbar">
                                 <a className={`navigation p-2 fw-regular mx-2 ${component === "Contact" ? "text-coral" : ""}`} onClick={() => componentrender("Contact")} >Contact Us</a>

@@ -50,7 +50,7 @@ const Contact = () => {
               <div>
                 <li>
                   <i className="fa fa-map" />
-                  <p>61B, Natesa Gounder Street, Muthur Road, Tiruppur - 638111.</p>
+                  <p>20 Cooper Square, New York, NY 10003, USA</p>
                 </li>
                 <li>
                   <i className="fa fa-envelope" />
@@ -58,8 +58,8 @@ const Contact = () => {
                 </li>
                 <li>
                   <i className="fa fa-phone" />
-                  <p>Phone : +91 6380603146 <br /><br />
-                    Office : 6380603146</p>
+                  <p>Phone : (252) 258-3799 <br /><br />
+                    Office : (717) 550-1675</p>
                 </li>
                 <li>
                   <i className="fa fa-clock" />
@@ -74,7 +74,7 @@ const Contact = () => {
         <div className='col-12 col-lg-6'>
           <div className="map pt-5">
             <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3166.2934956457793!2d77.71193770156479!3d10.947332185702578!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba99ae5a48d47fb%3A0x5c28a8662861f0a3!2sSIVARAJ%26CO%20VELLAKOVIL!5e0!3m2!1sen!2sin!4v1705856264701!5m2!1sen!2sin"
+              src=""
               className='w-100'
               height={450}
               style={{ border: 0 }}

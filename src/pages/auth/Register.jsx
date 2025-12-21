@@ -17,6 +17,18 @@ const Register = ({ componentrender }) => {
     state: '',
     pincode: '',
   });
+
+  // Evaluate password strength: strong > medium > weak
+  const getPasswordStrength = (pwd) => {
+    if (!pwd) return 'weak';
+    const hasUpper = /[A-Z]/.test(pwd);
+    const hasLower = /[a-z]/.test(pwd);
+    const hasNumber = /[0-9]/.test(pwd);
+    const hasSpecial = /[^A-Za-z0-9]/.test(pwd);
+    if (pwd.length >= 10 && hasUpper && hasLower && hasNumber && hasSpecial) return 'strong';
+    if (pwd.length >= 8 && ((hasUpper || hasLower) && hasNumber)) return 'medium';
+    return 'weak';
+  };
   const handleChange = (e) => {
     const { name, value } = e.target;
     setFormData({ ...formData, [name]: value });
@@ -25,6 +37,19 @@ const Register = ({ componentrender }) => {
   };
   const handleSubmit = async (e) => {
     e.preventDefault();
+
+    const strength = getPasswordStrength(formData.password);
+    if (strength === 'weak') {
+      Swal.fire({
+        icon: 'warning',
+        title: 'Password too weak',
+        text: 'Use at least 8 characters with letters and numbers. For strong, use 10+ chars with upper, lower, number, and special.',
+        showConfirmButton: true,
+        confirmButtonColor: 'black',
+      });
+      return;
+    }
+
     Swal.fire({
       html: `
           <div class="p-5" >
